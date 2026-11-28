@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Luthfi
 ### **Landscape Architecture Student | Web & AI Enthusiast | Visual Designer**
-Welcome to my corner of GitHub! I am a Landscape Architecture student at IPB University who loves bridging spatial design, visual storytelling, and modern technology—from web development and AI to interactive digital tools. I learn by designing, building, experimenting, and iterating.
+Welcome to my corner of GitHub! I am a Landscape Architecture student at IPB University who loves bridging spatial design, visual storytelling, and modern technology, from web development and AI to interactive digital tools. I learn by designing, building, experimenting, and iterating.
 
 </div>
 
