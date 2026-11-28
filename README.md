@@ -41,6 +41,6 @@ Welcome to my corner of GitHub! I am a Landscape Architecture student at IPB Uni
 
 ---
 ## ✨ Philosophy
-> "Every expert was once a beginner."
+> "Striving for excellence to craft a satisfying experience."
 
 Thanks for stopping by! Feel free to explore my repositories or connect with me on [LinkedIn](https://www.linkedin.com/in/luthfinabilramadhan). Let's build something awesome. 👋
